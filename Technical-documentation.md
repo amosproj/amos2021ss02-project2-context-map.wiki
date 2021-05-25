@@ -6,19 +6,6 @@ The Client is a single-page web app (SPA) presented by an internet browser. The 
 
 <img src="https://drive.google.com/uc?export=view&id=1ERLg31lqSF9RJ1Mq7c7dvZ6bLdaySLCq" width="700" height="450" >
 
-## Code Components
-The Frontend is made up out of single components that each represent and present different and dedicated aspects of the user interface.
-
-To coordinate the components, they interact with a Store/State-Manager, which is the single source of truth for data in the app. The store communicates with Services that perform requests to the Backend server.
-
-## Technology Stack
-The Client runs via HTML, CSS and JavaScript in a Browser. React is used as the technology to render the pages.
-
-The Backend is required to be a NodeJS Server. At the current state, it is still open for discussion if it should run in a docker container or not, as well as further backend frameworks.
-
-The Database is either a RDF or a neo4j database (requirement).
-
-
 ### Client
 The SPA provides multiple features and components. These use services that are using a [`HTTPService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/services/http/HttpService.ts) that is making HTTP-requests to the backend. The individual features and components are summarized here.
 
@@ -48,6 +35,18 @@ TODO Johannes
 
 ### Database
 The database uses a preprocessed [neo4j northwind](https://neo4j.com/developer/example-data/) dump. This dump is loaded into a docker container that can be accessed by an URL that is set in the run configurations or in [start-database.ps1](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/build/start-database.ps1)/[start-database.sh](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/build/start-database.sh). 
+
+## Code Components
+The Frontend is made up out of single components that each represent and present different and dedicated aspects of the user interface.
+
+To coordinate the components, they interact with a Store/State-Manager, which is the single source of truth for data in the app. The store communicates with Services that perform requests to the Backend server.
+
+## Technology Stack
+The Client runs via HTML, CSS and JavaScript in a Browser. React is used as the technology to render the pages.
+
+The Backend is required to be a NodeJS Server. At the current state, it is still open for discussion if it should run in a docker container or not, as well as further backend frameworks.
+
+The Database is either a RDF or a neo4j database (requirement).
 
 
 
