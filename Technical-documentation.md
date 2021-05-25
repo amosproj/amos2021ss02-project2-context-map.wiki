@@ -9,11 +9,10 @@ The Client is a single-page web app (SPA) presented by an internet browser. The 
 ### Client
 The SPA provides multiple features and components. These use services that are using a [`HTTPService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/services/http/HttpService.ts) that is making HTTP-requests to the backend. The individual features and components are summarized here.
 
-* [__visualization__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/frontend/src/visualization)
-  * [__Graph__](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/visualization/Graph.tsx) <br>
+* [__Graph__](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/visualization/Graph.tsx) <br>
 The data is represented by a conventional mathematical graph. 
 
-  * [__filtering__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/frontend/src/visualization/filtering) <br>
+* [__filtering__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/frontend/src/visualization/filtering) <br>
 The specific nodes and relationships can be filtered by the user, so only the parts of the graph that are wanted are displayed. For that, the [`FilterService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/services/filter/FilterService.ts) sends a HTTP-request with a [`FilterQuery`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/queries/FilterQuery.ts) to the backend. The backend then returns a [`QueryResult`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/queries/QueryResult.ts) that is converted to a visible graph-object.
 
 * [__Search bar__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/frontend/src/search) <br>
