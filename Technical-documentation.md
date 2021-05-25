@@ -26,7 +26,7 @@ The Backend is created with [NestJS](https://nestjs.com/) and provides backgroun
 The backend is structured in the following component types:
 - **Controller** (named like `<description>.controller.ts`) <br>
   A controller is responsible for answering HTTP requests by providing endpoints and parsing incoming HTTP requests (like parameters). Controllers should not contain contain domain logic and only parse incoming requests, forward them to services, and then responding with the results from the service.
-- **Service** (named like `description>.service.ts`) <br>
+- **Service** (named like `<description>.service.ts`) <br>
   A service is responsible for the domain logic. They work completely independent from the possible endpoints (like HTTP endpoints). 
 
 #### Components
