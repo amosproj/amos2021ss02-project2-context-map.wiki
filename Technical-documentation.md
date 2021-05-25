@@ -20,16 +20,25 @@ The Searchbar is a component that queries the backend for a specific search quer
 
 
 ### Backend
-The Backend provides background processing for each feature or component. The HTTP-requests from the client are recieved by controllers and forwarded to services. These services make requests to the database with a nestjs-compliant [`Neo4jService`](https://github.com/adam-cowley/nest-neo4j/blob/master/src/neo4j.service.ts). The requests that are made and the background logic of the features and components are summarized here.
+The Backend is created with [NestJS](https://nestjs.com/) and provides background processing for each feature or component. The HTTP-requests from the client are recieved by controllers and forwarded to services. These services make requests to the database with a nestjs-compliant [`Neo4jService`](https://github.com/adam-cowley/nest-neo4j/blob/master/src/neo4j.service.ts). The requests that are made and the background logic of the features and components are summarized here.
 
-* [__filter__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/filter) <br>
+#### General Structure
+The backend is structured in the following component types:
+- **Controller** (named like `<description>.controller.ts`) <br>
+  A controller is responsible for answering HTTP requests by providing endpoints and parsing incoming HTTP requests (like parameters). Controllers should not contain contain domain logic and only parse incoming requests, forward them to services, and then responding with the results from the service.
+- **Service** (named like `description>.service.ts`) <br>
+  A service is responsible for the domain logic. They work completely independent from the possible endpoints (like HTTP endpoints). 
+
+#### Components
+
+* [__Filter__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/filter) <br>
 The [`FilterService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/backend/src/filter/filter.service.ts) provides methods for filtering certain entities from the database based on a given [`FilterQuery`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/queries/FilterQuery.ts), and also for querying [`EntityTypeFilterModel`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/filter/NodeTypeFilterModel.ts)'s that are used for displaying the different entities to the filter-view. For executing [`FilterCondition`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/queries/FilterQuery.ts)'s an [ `EntityFilterConditionExecutor`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/backend/src/filter/EntityFilterConditionExecutor.ts) is used. For putting [`FilterCondition`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/queries/FilterQuery.ts)'s together, a [`FilterConditionBuilder`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/backend/src/filter/FilterConditionBuilder.ts) is used.
 
 
-* [__schema__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/schema) <br>
+* [__Schema__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/schema) <br>
 The [`SchemaService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/backend/src/schema/schema.service.ts) provides methods for querying [`EntityType`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/shared/src/schema/EntityType.ts)'s that are displayed in the filter-view.
 
-* [__search__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/search) <br>
+* [__Search__](https://github.com/amosproj/amos-ss2021-project2-context-map/tree/main/backend/src/search) <br>
 The search is performed via a in memory search with [minisearch](https://github.com/lucaong/minisearch). This is done since this provides more flexibility like searching for attributes. Furthermore, we cannot assume that the required DB has a full search index nor that the program has write access, so we decided against an in database search.
 
 ### Database
