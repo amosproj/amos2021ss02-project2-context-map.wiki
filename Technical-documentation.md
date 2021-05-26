@@ -50,11 +50,11 @@ The Frontend is made up out of single components that each represent and present
 To coordinate the components, they interact with a Store/State-Manager, which is the single source of truth for data in the app. The store communicates with Services that perform requests to the Backend server.
 
 ## Technology Stack
-The Client runs via HTML, CSS and JavaScript in a Browser. React is used as the technology to render the pages.
+The Client runs via HTML, CSS and TypeScript in a Browser. React is used as the technology to render the pages.
 
-The Backend is required to be a NodeJS Server. At the current state, it is still open for discussion if it should run in a docker container or not, as well as further backend frameworks.
+The Backend is required to be a NodeJS Server and it runs in a docker container.
 
-The Database is either a RDF or a neo4j database (requirement).
+The Database is a neo4j database.
 
 
 
