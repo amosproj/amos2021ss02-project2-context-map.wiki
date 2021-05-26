@@ -13,13 +13,22 @@ It is required to install node with version 12.x or higher.
 `npm i -g yarn`
 
 ### Run the project
-> :warning: **Scripts are currently only available for the windows platform or platforms that have powershell installed**  
+#### Windows and platforms with powershell installed
 
 To start the project, navigate to the `/build` directory within the repository clone and run each of the scripts in the following order within a separate shell instance.
 ```
 1. start-database.ps1
 2. start-backend-dbg.ps1 
 3. start-frontend-dbg.ps1
+```
+
+#### Linux and Mac
+
+To start the project, navigate to the `/build` directory within the repository clone and run each of the scripts in the following order.
+```
+1. ./start-database.sh &
+2. ./start-backend-dbg.sh & 
+3. ./start-frontend-dbg.sh &
 ```
 
 ## How to deploy
