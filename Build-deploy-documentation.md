@@ -1,7 +1,5 @@
 # Build and deploy documentation
 ## How to build
-> :warning: **There is currently no common build system in place. Current development focuses on this issue, which is tracked by [#37](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/37) and [#60](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/60).**  
-
 ### Prerequisites
 1. Clone the repository via  
 `git clone https://github.com/amosproj/amos-ss2021-project2-context-map.git`
@@ -33,6 +31,8 @@ To start the project, navigate to the `/build` directory within the repository c
 
 ## How to deploy
 > :warning: **Deployment currently is only rudimentary. There is no automatic deployment. [#151](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/151) tracks the deployability to docker containers for easy setup.**
+
+> :warning: **There is currently no common deployment system in place. Current development focuses on this issue, which is tracked by [#37](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/37) and [#60](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/60).**  
 
 ## Frontend
 1. Make sure to have all the prerequisites from above
