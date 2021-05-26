@@ -52,7 +52,7 @@ To coordinate the components, they interact with a Store/State-Manager, which is
 ## Technology Stack
 The Client runs via HTML, CSS and TypeScript in a Browser. React is used as the technology to render the pages.
 
-The Backend is required to be a NodeJS Server and it runs in a docker container.
+The Backend is a NodeJS Server using [NestJS](https://nestjs.com/) and it runs in a docker container.
 
 The Database is a neo4j database.
 
