@@ -34,14 +34,14 @@ To start the project, navigate to the `/build` directory within the repository c
 
 > :warning: **There is currently no common deployment system in place. Current development focuses on this issue, which is tracked by [#37](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/37) and [#60](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/60).**  
 
-## Frontend
+### Frontend
 1. Make sure to have all the prerequisites from above
 2. Navigate to the `/frontend` in the project directory
 3. Execute `yarn install` to install the dependencies
 4. Execute `yarn build` to build the frontend project. The build output is located in the `dist` folder.
 5. To configure the frontend, add a `.env` file to the build output. An example is included in the project sources.
 
-## Backend
+### Backend
 1. Make sure to have all the prerequisites from above
 2. Navigate to the `/backend` in the project directory
 3. Execute `yarn install` to install the dependencies
