@@ -22,7 +22,7 @@ To start the project, navigate to the `/build` directory within the repository c
 3. start-frontend-dbg.ps1
 ```
 
-## How to build
+## How to deploy
 > :warning: **Deployment currently is only rudimentary. There is no automatic deployment. [#151](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/151) tracks the deployability to docker containers for easy setup.**
 
 ## Frontend
