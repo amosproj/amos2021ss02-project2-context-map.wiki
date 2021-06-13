@@ -19,7 +19,7 @@ The frontend is a [React](https://reactjs.org/) SPA written in [TypeScript](http
   - Services that make HTTP requests use the `HttpService` to unify app-wide settings and behaviour, e.g. common error mapping (error code to custom error object).
 - Stores
   - Stores are singleton instances that contain the app's state as single point of truth and work according to the observer pattern.
-  - More information in [Store Documentation](Stores.md).
+  - More information in [Store Documentation](Stores).
 
 ### Components
 The SPA provides multiple features and components. These use services that are using a [`HTTPService`](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/frontend/src/services/http/HttpService.ts) that is making HTTP-requests to the backend. The individual features and components are summarized here.
