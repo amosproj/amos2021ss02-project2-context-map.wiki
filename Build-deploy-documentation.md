@@ -4,7 +4,7 @@
 1. Clone the repository via  
 `git clone https://github.com/amosproj/amos-ss2021-project2-context-map.git`
 
-1. Install node from [https://nodejs.org/en/](https://nodejs.org/en/).   
+1. Install node from [https://nodejs.org/en/](https://nodejs.org/en/) and make sure to add your installation directory to PATH.   
 It is required to install node with version 12.x or higher.
 
 1. Install docker from [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/).
