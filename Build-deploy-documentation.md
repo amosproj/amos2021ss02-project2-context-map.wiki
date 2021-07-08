@@ -1,6 +1,7 @@
 # Build and deploy documentation
 ## How to build
 ### Prerequisites
+> :warning: **Make sure to clone the repository with LF line ending applied when working on windows** 
 1. Clone the repository via  
 `git clone https://github.com/amosproj/amos-ss2021-project2-context-map.git`
 
@@ -40,21 +41,17 @@ Once database, backend and frontend were built for one time, the backend and fro
 ```
 
 ## How to deploy
-> :warning: **Deployment currently is only rudimentary. There is no automatic deployment. [#151](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/151) tracks the deployability to docker containers for easy setup.**
+To deploy the project execute the deploy script in the repository root directory after cloning.  
+When working on windows, execute the `deploy.ps1` script, on linux and MacOs, run the `deploy.sh` script.  
+The deployment artifacts are copied to the `artifacts` folder in the repository root.   
 
-> :warning: **There is currently no common deployment system in place. Current development focuses on this issue, which is tracked by [#37](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/37) and [#60](https://github.com/amosproj/amos-ss2021-project2-context-map/issues/60).**  
+To execute the deployment artifacts on the target machine follow tese steps:  
+1. Make sure that docker is installed on the target machine. If not, install it as described in [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/)  
+If the target machine runs with windows, make sure that docker is running with `Linux containers`. 
+3. Copy the content of the `artifacts` folder to the target machine.
+4. Execute the `kmap` script to run the software on the target machine.  
+On linux machines, execute the `kmap.sh` script, on windows machines the `kmap.ps1` script.
 
-### Frontend
-1. Make sure to have all the prerequisites from above
-2. Navigate to the `/frontend` in the project directory
-3. Execute `yarn install` to install the dependencies
-4. Execute `yarn build` to build the frontend project. The build output is located in the `dist` folder.
-5. To configure the frontend, add a `.env` file to the build output. An example is included in the project sources.
-
-### Backend
-1. Make sure to have all the prerequisites from above
-2. Navigate to the `/backend` in the project directory
-3. Execute `yarn install` to install the dependencies
-4. Execute `yarn build` to build the frontend project. The build output is located in the `dist` folder.
-5. To configure the frontend, add a `.env` file to the build output. An example is included in the project sources.
+## Demo
+A public demo of the project is available at [http://5.183.20.2/](http://5.183.20.2/).
   
