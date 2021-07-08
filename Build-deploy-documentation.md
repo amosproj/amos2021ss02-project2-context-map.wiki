@@ -21,8 +21,8 @@ It is required to install node with version 12.x or higher.
 
 Run each of the scripts in the following order within a separate shell instance.
 ```
-4. start-backend-dbg.ps1 
-5. start-frontend-dbg.ps1
+4. .\start-backend-dbg.ps1 
+5. .\start-frontend-dbg.ps1
 ```
 
 #### Linux and Mac
