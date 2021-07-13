@@ -57,7 +57,7 @@ The [`SchemaService`](https://github.com/amosproj/amos-ss2021-project2-context-m
 The search is performed via a in memory search with [minisearch](https://github.com/lucaong/minisearch). This is done since this provides more flexibility like searching for attributes. Furthermore, we cannot assume that the required DB has a full search index nor that the program has write access, so we decided against an in database search.
 
 ## Database
-The database uses a preprocessed [neo4j northwind](https://neo4j.com/developer/example-data/) dump. This dump is loaded into a docker container that can be accessed by an URL that is set in the run configurations or in [start-database.ps1](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/build/start-database.ps1)/[start-database.sh](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/build/start-database.sh). 
+The database uses a preprocessed [neo4j northwind](https://neo4j.com/developer/example-data/) dump. This dump is loaded into a docker container that can be accessed by an URL that is set in the run configurations or in [start-database.js](https://github.com/amosproj/amos-ss2021-project2-context-map/blob/main/build/start-database.js).
 
 ## Code Components
 The Frontend is made up out of single components that each represent and present different and dedicated aspects of the user interface.
